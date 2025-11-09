@@ -1,0 +1,7 @@
+#home {
+  .gradient {
+    background: linear-gradient(90deg, $indigo, #c906a7, $red);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}

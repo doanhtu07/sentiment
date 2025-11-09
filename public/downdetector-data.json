@@ -1,0 +1,467 @@
+[
+    {
+        "timestamp": "2025-11-08T00:59:00",
+        "baseline": 18,
+        "reports": 17
+    },
+    {
+        "timestamp": "2025-11-08T01:14:00",
+        "baseline": 18,
+        "reports": 13
+    },
+    {
+        "timestamp": "2025-11-08T01:29:00",
+        "baseline": 16,
+        "reports": 22
+    },
+    {
+        "timestamp": "2025-11-08T01:44:00",
+        "baseline": 15,
+        "reports": 25
+    },
+    {
+        "timestamp": "2025-11-08T01:59:00",
+        "baseline": 13,
+        "reports": 16
+    },
+    {
+        "timestamp": "2025-11-08T02:14:00",
+        "baseline": 12,
+        "reports": 11
+    },
+    {
+        "timestamp": "2025-11-08T02:29:00",
+        "baseline": 11,
+        "reports": 9
+    },
+    {
+        "timestamp": "2025-11-08T02:44:00",
+        "baseline": 11,
+        "reports": 14
+    },
+    {
+        "timestamp": "2025-11-08T02:59:00",
+        "baseline": 10,
+        "reports": 9
+    },
+    {
+        "timestamp": "2025-11-08T03:14:00",
+        "baseline": 11,
+        "reports": 9
+    },
+    {
+        "timestamp": "2025-11-08T03:29:00",
+        "baseline": 11,
+        "reports": 5
+    },
+    {
+        "timestamp": "2025-11-08T03:44:00",
+        "baseline": 12,
+        "reports": 6
+    },
+    {
+        "timestamp": "2025-11-08T03:59:00",
+        "baseline": 12,
+        "reports": 14
+    },
+    {
+        "timestamp": "2025-11-08T04:14:00",
+        "baseline": 14,
+        "reports": 3
+    },
+    {
+        "timestamp": "2025-11-08T04:29:00",
+        "baseline": 15,
+        "reports": 11
+    },
+    {
+        "timestamp": "2025-11-08T04:44:00",
+        "baseline": 17,
+        "reports": 4
+    },
+    {
+        "timestamp": "2025-11-08T04:59:00",
+        "baseline": 19,
+        "reports": 3
+    },
+    {
+        "timestamp": "2025-11-08T05:14:00",
+        "baseline": 22,
+        "reports": 10
+    },
+    {
+        "timestamp": "2025-11-08T05:29:00",
+        "baseline": 24,
+        "reports": 7
+    },
+    {
+        "timestamp": "2025-11-08T05:44:00",
+        "baseline": 27,
+        "reports": 16
+    },
+    {
+        "timestamp": "2025-11-08T05:59:00",
+        "baseline": 30,
+        "reports": 19
+    },
+    {
+        "timestamp": "2025-11-08T06:14:00",
+        "baseline": 33,
+        "reports": 13
+    },
+    {
+        "timestamp": "2025-11-08T06:29:00",
+        "baseline": 35,
+        "reports": 21
+    },
+    {
+        "timestamp": "2025-11-08T06:44:00",
+        "baseline": 37,
+        "reports": 24
+    },
+    {
+        "timestamp": "2025-11-08T06:59:00",
+        "baseline": 40,
+        "reports": 36
+    },
+    {
+        "timestamp": "2025-11-08T07:14:00",
+        "baseline": 43,
+        "reports": 29
+    },
+    {
+        "timestamp": "2025-11-08T07:29:00",
+        "baseline": 44,
+        "reports": 41
+    },
+    {
+        "timestamp": "2025-11-08T07:44:00",
+        "baseline": 46,
+        "reports": 32
+    },
+    {
+        "timestamp": "2025-11-08T07:59:00",
+        "baseline": 47,
+        "reports": 57
+    },
+    {
+        "timestamp": "2025-11-08T08:14:00",
+        "baseline": 50,
+        "reports": 43
+    },
+    {
+        "timestamp": "2025-11-08T08:29:00",
+        "baseline": 49,
+        "reports": 37
+    },
+    {
+        "timestamp": "2025-11-08T08:44:00",
+        "baseline": 50,
+        "reports": 50
+    },
+    {
+        "timestamp": "2025-11-08T08:59:00",
+        "baseline": 52,
+        "reports": 54
+    },
+    {
+        "timestamp": "2025-11-08T09:14:00",
+        "baseline": 55,
+        "reports": 35
+    },
+    {
+        "timestamp": "2025-11-08T09:29:00",
+        "baseline": 56,
+        "reports": 36
+    },
+    {
+        "timestamp": "2025-11-08T09:44:00",
+        "baseline": 57,
+        "reports": 35
+    },
+    {
+        "timestamp": "2025-11-08T09:59:00",
+        "baseline": 56,
+        "reports": 37
+    },
+    {
+        "timestamp": "2025-11-08T10:14:00",
+        "baseline": 58,
+        "reports": 42
+    },
+    {
+        "timestamp": "2025-11-08T10:29:00",
+        "baseline": 59,
+        "reports": 37
+    },
+    {
+        "timestamp": "2025-11-08T10:44:00",
+        "baseline": 59,
+        "reports": 52
+    },
+    {
+        "timestamp": "2025-11-08T10:59:00",
+        "baseline": 58,
+        "reports": 55
+    },
+    {
+        "timestamp": "2025-11-08T11:14:00",
+        "baseline": 59,
+        "reports": 58
+    },
+    {
+        "timestamp": "2025-11-08T11:29:00",
+        "baseline": 59,
+        "reports": 47
+    },
+    {
+        "timestamp": "2025-11-08T11:44:00",
+        "baseline": 60,
+        "reports": 45
+    },
+    {
+        "timestamp": "2025-11-08T11:59:00",
+        "baseline": 59,
+        "reports": 61
+    },
+    {
+        "timestamp": "2025-11-08T12:14:00",
+        "baseline": 60,
+        "reports": 34
+    },
+    {
+        "timestamp": "2025-11-08T12:29:00",
+        "baseline": 59,
+        "reports": 61
+    },
+    {
+        "timestamp": "2025-11-08T12:44:00",
+        "baseline": 60,
+        "reports": 63
+    },
+    {
+        "timestamp": "2025-11-08T12:59:00",
+        "baseline": 59,
+        "reports": 45
+    },
+    {
+        "timestamp": "2025-11-08T13:14:00",
+        "baseline": 61,
+        "reports": 43
+    },
+    {
+        "timestamp": "2025-11-08T13:29:00",
+        "baseline": 60,
+        "reports": 50
+    },
+    {
+        "timestamp": "2025-11-08T13:44:00",
+        "baseline": 60,
+        "reports": 46
+    },
+    {
+        "timestamp": "2025-11-08T13:59:00",
+        "baseline": 60,
+        "reports": 28
+    },
+    {
+        "timestamp": "2025-11-08T14:14:00",
+        "baseline": 61,
+        "reports": 45
+    },
+    {
+        "timestamp": "2025-11-08T14:29:00",
+        "baseline": 61,
+        "reports": 48
+    },
+    {
+        "timestamp": "2025-11-08T14:44:00",
+        "baseline": 61,
+        "reports": 54
+    },
+    {
+        "timestamp": "2025-11-08T14:59:00",
+        "baseline": 61,
+        "reports": 69
+    },
+    {
+        "timestamp": "2025-11-08T15:14:00",
+        "baseline": 59,
+        "reports": 112
+    },
+    {
+        "timestamp": "2025-11-08T15:29:00",
+        "baseline": 59,
+        "reports": 93
+    },
+    {
+        "timestamp": "2025-11-08T15:44:00",
+        "baseline": 60,
+        "reports": 43
+    },
+    {
+        "timestamp": "2025-11-08T15:59:00",
+        "baseline": 59,
+        "reports": 42
+    },
+    {
+        "timestamp": "2025-11-08T16:14:00",
+        "baseline": 59,
+        "reports": 48
+    },
+    {
+        "timestamp": "2025-11-08T16:29:00",
+        "baseline": 59,
+        "reports": 51
+    },
+    {
+        "timestamp": "2025-11-08T16:44:00",
+        "baseline": 59,
+        "reports": 46
+    },
+    {
+        "timestamp": "2025-11-08T16:59:00",
+        "baseline": 58,
+        "reports": 51
+    },
+    {
+        "timestamp": "2025-11-08T17:14:00",
+        "baseline": 60,
+        "reports": 47
+    },
+    {
+        "timestamp": "2025-11-08T17:29:00",
+        "baseline": 60,
+        "reports": 56
+    },
+    {
+        "timestamp": "2025-11-08T17:44:00",
+        "baseline": 59,
+        "reports": 63
+    },
+    {
+        "timestamp": "2025-11-08T17:59:00",
+        "baseline": 23,
+        "reports": 70
+    },
+    {
+        "timestamp": "2025-11-08T18:14:00",
+        "baseline": 59,
+        "reports": 57
+    },
+    {
+        "timestamp": "2025-11-08T18:29:00",
+        "baseline": 61,
+        "reports": 65
+    },
+    {
+        "timestamp": "2025-11-08T18:44:00",
+        "baseline": 59,
+        "reports": 81
+    },
+    {
+        "timestamp": "2025-11-08T18:59:00",
+        "baseline": 60,
+        "reports": 58
+    },
+    {
+        "timestamp": "2025-11-08T19:14:00",
+        "baseline": 60,
+        "reports": 64
+    },
+    {
+        "timestamp": "2025-11-08T19:29:00",
+        "baseline": 59,
+        "reports": 91
+    },
+    {
+        "timestamp": "2025-11-08T19:44:00",
+        "baseline": 57,
+        "reports": 52
+    },
+    {
+        "timestamp": "2025-11-08T19:59:00",
+        "baseline": 55,
+        "reports": 49
+    },
+    {
+        "timestamp": "2025-11-08T20:14:00",
+        "baseline": 52,
+        "reports": 49
+    },
+    {
+        "timestamp": "2025-11-08T20:29:00",
+        "baseline": 49,
+        "reports": 46
+    },
+    {
+        "timestamp": "2025-11-08T20:44:00",
+        "baseline": 47,
+        "reports": 55
+    },
+    {
+        "timestamp": "2025-11-08T20:59:00",
+        "baseline": 42,
+        "reports": 48
+    },
+    {
+        "timestamp": "2025-11-08T21:14:00",
+        "baseline": 40,
+        "reports": 39
+    },
+    {
+        "timestamp": "2025-11-08T21:29:00",
+        "baseline": 36,
+        "reports": 51
+    },
+    {
+        "timestamp": "2025-11-08T21:44:00",
+        "baseline": 34,
+        "reports": 29
+    },
+    {
+        "timestamp": "2025-11-08T21:59:00",
+        "baseline": 33,
+        "reports": 40
+    },
+    {
+        "timestamp": "2025-11-08T22:14:00",
+        "baseline": 33,
+        "reports": 51
+    },
+    {
+        "timestamp": "2025-11-08T22:29:00",
+        "baseline": 31,
+        "reports": 27
+    },
+    {
+        "timestamp": "2025-11-08T22:44:00",
+        "baseline": 27,
+        "reports": 28
+    },
+    {
+        "timestamp": "2025-11-08T22:59:00",
+        "baseline": 27,
+        "reports": 24
+    },
+    {
+        "timestamp": "2025-11-08T23:14:00",
+        "baseline": 28,
+        "reports": 34
+    },
+    {
+        "timestamp": "2025-11-08T23:29:00",
+        "baseline": 25,
+        "reports": 28
+    },
+    {
+        "timestamp": "2025-11-08T23:44:00",
+        "baseline": 23,
+        "reports": 19
+    },
+    {
+        "timestamp": "2025-11-08T23:59:00",
+        "baseline": 20,
+        "reports": 27
+    }
+]

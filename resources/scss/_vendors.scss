@@ -1,0 +1,21 @@
+@use '@fortawesome/fontawesome-free/scss/variables' with (
+  $font-path: '@fortawesome/fontawesome-free/webfonts',
+);
+
+@use '@fortawesome/fontawesome-free/scss/fontawesome';
+@use '@fortawesome/fontawesome-free/scss/regular';
+@use '@fortawesome/fontawesome-free/scss/solid';
+@use '@fortawesome/fontawesome-free/scss/brands';
+
+// Bootstrap
+$gray-100: hsl(210, 20%, 98%) !default;
+$gray-200: hsl(210, 20%, 95%) !default;
+$gray-300: hsl(210, 20%, 89%) !default;
+$gray-400: hsl(210, 20%, 81%) !default;
+$gray-500: hsl(210, 20%, 71%) !default;
+$gray-600: hsl(210, 20%, 46%) !default;
+$gray-700: hsl(210, 20%, 31%) !default;
+$gray-800: hsl(210, 20%, 23%) !default;
+$gray-900: hsl(210, 50%, 15%) !default;
+
+@import 'bootstrap';

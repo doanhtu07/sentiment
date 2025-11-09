@@ -1,0 +1,16 @@
+### Gemini
+POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent
+x-goog-api-key: {{GEMINI_API_KEY}}
+Content-Type: application/json
+
+{
+  "contents": [
+    {
+      "parts": [
+        {
+          "text": "Analyze the sentiment about T-Mobile in the text given below and rate from -10 to 10, where -10 is the most negative, 0 is neutral, and 10 is the most positive. Just return the sentiment value.\nT-Mobile rep just helped me save $10"
+        }
+      ]
+    }
+  ]
+}
